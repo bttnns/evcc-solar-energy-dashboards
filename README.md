@@ -12,6 +12,9 @@ Live power flow and daily energy totals:
 - Efficiency gauge
 - Peak solar power and energy records
 
+<img width="828" height="764" alt="today1" src="https://github.com/user-attachments/assets/0836a43f-a2cc-4bed-9218-8d3396191217" />
+<img width="819" height="352" alt="today2" src="https://github.com/user-attachments/assets/bb2f70c1-bb22-4fe7-bc89-e612b31ce71a" />
+
 ### evcc History
 Day-over-day trends and cost analysis:
 - Daily energy inputs (solar, grid import) and outputs (grid export, home, charger)
@@ -21,6 +24,10 @@ Day-over-day trends and cost analysis:
 - Estimated utility bill breakdown
 - Daily cost trend with cumulative net
 - Solar energy year-over-year comparison
+
+<img width="825" height="579" alt="history1" src="https://github.com/user-attachments/assets/d30e40f7-ddad-4e8c-b65b-e892626a4c65" />
+<img width="819" height="627" alt="history2" src="https://github.com/user-attachments/assets/36d33f9f-ae00-4045-9ea7-a384a4d6b21a" />
+<img width="856" height="743" alt="history3" src="https://github.com/user-attachments/assets/99e788f3-25a8-4380-a272-b8213af36505" />
 
 ## Prerequisites
 
